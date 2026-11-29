@@ -38,12 +38,8 @@ A local multimodal AI assistant in Telegram: voice, vision, memory of every conv
 
 C++20 · Python · llama.cpp · Local LLMs (MoE) · RAG & Embeddings · TTS / STT · Telegram (TDLib / Bot API) · Docker · Linux / WSL · SQL · FFmpeg
 
-### 🎬 Creative & Digital
-
-Short-form video editing and product demos · Generative content · DaVinci Resolve
-
 ### 💼 Open to Opportunities
 
 Full-time · Freelance · Contract · Remote
 
-[LinkedIn](https://www.linkedin.com/in/egor-rozhdestvenskiy-163a04430/) · [Upwork](https://www.upwork.com/freelancers/~01fbcdeb19aaa96fbc) · [Contra](https://contra.com/egor_8np13j55) · [jobreklama666@gmail.com](mailto:jobreklama666@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/egor-rozhdestvenskiy-163a04430/) · [Upwork](https://www.upwork.com/freelancers/~01fbcdeb19aaa96fbc) · [Contra](https://contra.com/egor_8np13j55) · [develumen@gmail.com](mailto:develumen@gmail.com)
