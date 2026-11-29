@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="775" viewBox="0 0 360 155">
+<defs><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff1cc"/><stop offset="100%" stop-color="#b58a46"/></linearGradient><radialGradient id="red"><stop offset="0%" stop-color="#a61e28" stop-opacity=".35"/><stop offset="100%" stop-color="#a61e28" stop-opacity="0"/></radialGradient></defs>
+<rect width="360" height="155" fill="#100c0e"/><ellipse cx="180" cy="80" rx="180" ry="75" fill="url(#red)"/><path d="M 0 23 C 75 110, 280 -5, 360 80" stroke="#a12632" opacity="0.14" fill="none"/><path d="M 0 35 C 75 119, 280 8, 360 90" stroke="#a12632" opacity="0.165" fill="none"/><path d="M 0 47 C 75 128, 280 21, 360 100" stroke="#a12632" opacity="0.19" fill="none"/><path d="M 0 59 C 75 137, 280 34, 360 110" stroke="#a12632" opacity="0.21500000000000002" fill="none"/><path d="M 0 71 C 75 146, 280 47, 360 120" stroke="#a12632" opacity="0.24000000000000002" fill="none"/>
+<path d="M 22 35 H 105 M 255 35 H 338" stroke="#aa8752" stroke-width=".7"/>
+<g font-family="Arial, sans-serif" text-anchor="middle"><text x="180" y="38" fill="#d2b88b" font-size="6.5" letter-spacing="2">INDEPENDENT AI ENGINEERING</text>
+<text x="180" y="83" font-family="Georgia, Liberation Serif, serif" font-size="36" letter-spacing="3" fill="url(#gold)">DE<tspan fill="#d42130">V</tspan>ILUMEN</text>
+<text x="180" y="103" font-size="9" fill="#e7d3ae" letter-spacing=".8">Applied AI Engineer &amp; AI Systems Architect</text>
+<path d="M 100 115 H 260" stroke="#806139" stroke-width=".5"/>
+<text x="180" y="132" font-size="7" fill="#bfa581" letter-spacing=".7">ARCHITECTURE · INTELLIGENCE · RELIABILITY</text></g></svg>
