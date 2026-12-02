@@ -20,7 +20,7 @@ A local multimodal AI assistant in Telegram: voice, vision, memory of every conv
 | --- | --- |
 | First reply **10× faster**: from minutes to seconds on the same GPU | Performance Engineering |
 | A **125B MoE model (6B active)** on a single 16 GB GPU, with the experts in system RAM | LLM Optimization |
-| **480+ automated tests** and golden traces of the turn loop | Software Reliability |
+| **520+ automated tests** and golden traces of the turn loop | Software Reliability |
 | Independent review by a second AI agent: **67 findings, 66 confirmed against the code, none false** | AI-Assisted Development · QA |
 
 📂 [Read the full case study](https://github.com/Devilumen/local-ai-assistant-case-study)
