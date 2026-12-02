@@ -6,9 +6,11 @@
 
 **I design, build, optimize, and evaluate AI systems — from local LLMs and multimodal assistants to intelligent agents and automation.**
 
+> 🆕 **New open-source release: [ACTA — AI Agent Audit Framework](https://github.com/Devilumen/devcore-acta).** Audit what your AI agent *did*, not what it *said*.
+
 ### 🧠 Core Expertise
 
-AI Agents · Context Engineering · RAG Memory · LLM Evals · Local LLMs & Inference Optimization · Voice & Vision (TTS / STT / Vision) · Automation
+AI Agents · Agent Auditing & Evals · Context Engineering · RAG Memory · Local LLMs & Inference Optimization · Voice & Vision (TTS / STT / Vision) · Automation
 
 ### 🔥 Flagship Project — DEVCORE
 
@@ -22,6 +24,22 @@ A local multimodal AI assistant in Telegram: voice, vision, memory of every conv
 | Independent review by a second AI agent: **67 findings, 66 confirmed against the code, none false** | AI-Assisted Development · QA |
 
 📂 [Read the full case study](https://github.com/Devilumen/local-ai-assistant-case-study)
+
+### 🛡 Open Source — ACTA
+
+<a href="https://github.com/Devilumen/devcore-acta"><img src="https://raw.githubusercontent.com/Devilumen/devcore-acta/main/docs/banner.jpg" alt="ACTA — AI Agent Audit Framework. Audit actions. Not answers." width="640"></a>
+
+Your AI agent tells a customer: *"Your refund has been issued."* **ACTA checks whether it actually happened.** It records every tool call the agent makes and holds every word the agent says to the customer against that record — with deterministic checks, not an LLM judge.
+
+| Result | What it shows |
+| --- | --- |
+| Same 8 scenarios, 3 runs each on a local 125B model: buggy agent **10/24**, fixed agent **24/24** | LLM Evals |
+| Caught a live agent **confirming refunds the payment gateway had declined** and **leaking another customer's e-mail** | AI Safety · Reliability |
+| **Deterministic verdicts**: any saved run can be re-checked later, without a GPU or a model | Reproducibility |
+| **126 tests**, one dependency, CI on Python 3.10–3.13, Apache-2.0 | Software Engineering |
+| Six rounds of independent review by a second AI agent before release | AI-Assisted Development · QA |
+
+⭐ [Explore ACTA on GitHub](https://github.com/Devilumen/devcore-acta)
 
 ### 📝 Engineering & Research
 
