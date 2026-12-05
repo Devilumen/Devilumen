@@ -50,7 +50,7 @@ Your AI agent tells a customer: *"Your refund has been issued."* **ACTA checks w
 - **[Rebuilding Without Breaking](https://github.com/Devilumen/local-ai-assistant-case-study/blob/main/docs/architecture.md)** — cleaning up and rebuilding the core without breaking it: 3,500+ dead lines removed, tests as the safety net.
 - **[AI Writes. AI Audits. Human Decides.](https://github.com/Devilumen/local-ai-assistant-case-study/blob/main/docs/ai-assisted-workflow.md)** — a process where one AI writes the code, another reviews it, and a human decides.
 - **[Staying in Character | Staying on Task](https://github.com/Devilumen/local-ai-assistant-case-study/blob/main/docs/prompt-injection-evaluation.md)** — does the assistant keep its character under pressure, and can instructions planted in a search result steer it?
-- **[Intelligence Under Constraint](https://github.com/Devilumen/local-ai-assistant-case-study/blob/main/docs/llm.md)** — the first local setup: a 27B model and speech synthesis on one 16 GB GPU.
+- **[Read the Web. Don't Obey It](https://github.com/Devilumen/local-ai-assistant-case-study/blob/main/docs/cognitio.md)** — how an AI agent reads web pages without taking orders from them: 13× less context, 0 harmful actions in 100 A/B runs.
 
 ### 🛠 Tech Stack
 
