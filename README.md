@@ -10,7 +10,7 @@
 
 ### 🧠 Core Expertise
 
-AI Agents · Agent Auditing & Evals · Context Engineering · RAG Memory · Local LLMs & Inference Optimization · Voice & Vision (TTS / STT / Vision) · Automation
+AI Agents · Agent Auditing & Evals · Context Engineering · Agent Memory (RAG & Person-Centric) · Local LLMs & Inference Optimization · Voice & Vision (TTS / STT / Vision) · Automation
 
 ### 🔥 Flagship Project — DEVCORE
 
@@ -20,7 +20,8 @@ A local multimodal AI assistant in Telegram: voice, vision, memory of every conv
 | --- | --- |
 | First reply **10× faster**: from minutes to seconds on the same GPU | Performance Engineering |
 | A **125B MoE model (6B active)** on a single 16 GB GPU, with the experts in system RAM | LLM Optimization |
-| **520+ automated tests** and golden traces of the turn loop | Software Reliability |
+| **MEMORIA**, memory of every conversation partner with sources and permissions: a story told in another chat recognized **7/10 vs 0/10** | Agent Memory |
+| **1,000+ automated tests** and golden traces of the turn loop | Software Reliability |
 | Independent review by a second AI agent: **67 findings, 66 confirmed against the code, none false** | AI-Assisted Development · QA |
 
 📂 [Read the full case study](https://github.com/Devilumen/local-ai-assistant-case-study)
@@ -43,6 +44,7 @@ Your AI agent tells a customer: *"Your refund has been issued."* **ACTA checks w
 
 ### 📝 Engineering & Research
 
+- **[MEMORIA: Beyond RAG](https://github.com/Devilumen/local-ai-assistant-case-study/blob/main/docs/memoria.md)** — person-centric AI memory: the assistant remembers people across chats, knows where each fact came from and where it may be said.
 - **[Breaking the Latency Barrier](https://github.com/Devilumen/local-ai-assistant-case-study/blob/main/docs/speed.md)** — how the assistant's reply went from minutes to seconds, and which hypotheses the measurements disproved.
 - **[Scaling Intelligence, Not Latency](https://github.com/Devilumen/local-ai-assistant-case-study/blob/main/docs/moe-on-16gb.md)** — a 5× larger model with 3× faster replies on the same 16 GB GPU.
 - **[The Cost of Thinking](https://github.com/Devilumen/local-ai-assistant-case-study/blob/main/docs/evaluation.md)** — what model reasoning costs, and how to compare settings fairly: blind LLM judges calibrated against a human.
