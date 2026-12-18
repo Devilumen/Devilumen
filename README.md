@@ -38,7 +38,7 @@ Your AI agent tells a customer: *"Your refund has been issued."* **ACTA checks w
 | Caught a live agent **confirming refunds the payment gateway had declined** and **leaking another customer's e-mail** | AI Safety · Reliability |
 | **Memory receipts**: catches an agent with long-term memory that **obeys a command hidden in its memory** or passes its own guess off as *"you told me"* | Agent Memory · AI Safety |
 | **Deterministic verdicts**: any saved run can be re-checked later, without a GPU or a model | Reproducibility |
-| **168 tests**, one dependency, CI on Python 3.10–3.13, Apache-2.0 | Software Engineering |
+| **174 tests**, one dependency, CI on Python 3.10–3.13, Apache-2.0 | Software Engineering |
 | Seven rounds of external AI-assisted code review; every finding stays in the tests | AI-Assisted Development · QA |
 
 ⭐ [Explore ACTA on GitHub](https://github.com/Devilumen/devcore-acta)
